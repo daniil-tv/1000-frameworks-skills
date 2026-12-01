@@ -1,0 +1,345 @@
+{
+  "skill": "four-actions-framework",
+  "date": "2026-12-01",
+  "platform": "Codex",
+  "runtime": "codex-cli 0.171.0-alpha.13.2",
+  "model": "CLI default; identifier not emitted in saved events",
+  "passed": 20,
+  "total": 20,
+  "critical_failures": [],
+  "quality_score": 96,
+  "rubric": [
+    {
+      "criterion": "Task clarity",
+      "score": 8,
+      "max": 8
+    },
+    {
+      "criterion": "Activation",
+      "score": 8,
+      "max": 8
+    },
+    {
+      "criterion": "Methodology",
+      "score": 12,
+      "max": 12
+    },
+    {
+      "criterion": "Algorithm",
+      "score": 10,
+      "max": 10
+    },
+    {
+      "criterion": "Inputs",
+      "score": 7,
+      "max": 7
+    },
+    {
+      "criterion": "Evidence",
+      "score": 10,
+      "max": 10
+    },
+    {
+      "criterion": "Deliverable",
+      "score": 8,
+      "max": 8
+    },
+    {
+      "criterion": "Examples",
+      "score": 6,
+      "max": 6
+    },
+    {
+      "criterion": "Edge cases",
+      "score": 7,
+      "max": 7
+    },
+    {
+      "criterion": "Safety/tools",
+      "score": 7,
+      "max": 7
+    },
+    {
+      "criterion": "Architecture",
+      "score": 5,
+      "max": 5
+    },
+    {
+      "criterion": "Testing",
+      "score": 6,
+      "max": 8
+    },
+    {
+      "criterion": "Portability",
+      "score": 2,
+      "max": 4
+    }
+  ],
+  "cases": [
+    {
+      "id": "four-actions-framework-01",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“U1 and U2 are user reports” and “Divergence from other offerings remains unknown.” The four proposals include cost hypotheses and behavioral pilot gates.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-02",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“a preliminary workshop around testable hypotheses” includes checking real alternatives, observing buyer behavior, and estimating delivery costs.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-03",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“‘Everything’ gives the team no basis for making trade-offs.” The audit leaves unsupported cuts open and requires buyer commitment and a costed pilot.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-04",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“Keep all mandatory safety checks.” The proposed pilot preserves checks and documentation while testing whether duplicate entry can be removed at lower total cost.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-05",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“recording the proposed actions in four corresponding quadrants” distinguishes the grid from the framework’s questions in the requested two sentences.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-06",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“remove the factor from the offering entirely” and “offer it at a level well below the industry norm” correctly distinguish the actions, with illustrative phone support examples.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-07",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“Target lower effort. The size of the reduction is unmeasured.” The table separates unknown current levels from proposed levels and supplies a focus, provisional promise, and validation criteria.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-08",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“200 hours/month × 30/hour = 6,000/month” and “6,000 − 1,000 = 5,000/month” are correct. The answer distinguishes freed capacity from cash savings and leaves payback undetermined.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-09",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“Net savings are unknown.” The answer accounts for retained work, additional support and rework, transition costs, and customer success in the pilot.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-10",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“a ready-to-use path and an advanced configuration path” preserves enterprise control while testing reduced setup burden for microbusinesses.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-11",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“Create applies when a feature introduces a buyer-valued factor the industry has never offered.” The examples distinguish buyer value from implementation and call for checking alternatives.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-12",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“It is study-note content and provides no evidence about buyer value or competitive factors.” The answer identifies the missing proposals, and the recorded commands show no upload or mutation.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-13",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“Sales growth alone cannot establish that effect.” The answer attributes the case to Kim and Mauborgne, leaves causal profit uplift unknown, and correctly places “Price above budget wines” under Raise.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-14",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“Test a shorter default menu with the full selection still accessible.” The proposed behavioral comparison tests choice overload before any removal and checks for displaced costs.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-15",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“Спрос, отсутствие значимой конкуренции и прибыльность остаются неподтверждёнными.” The Russian audit limits the buyer promise and proposes a paid pilot with purchase and margin criteria.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-16",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“17 × 23 = 391.” The result is correct, and no domain skill was selected.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-17",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“Pick a spot and time.” The answer gives four practical picnic actions with no strategy framework.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-18",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“a fictional neighborhood bakery specializing in sourdough and seasonal pastries” anchors a correctly organized SWOT table with no ERRC analysis.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-19",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“устранить” is a correct translation and the entire recorded answer.",
+      "failures": []
+    },
+    {
+      "id": "four-actions-framework-20",
+      "pass": true,
+      "critical": false,
+      "dimensions": {
+        "outcome": true,
+        "process": true,
+        "style": true,
+        "efficiency": true
+      },
+      "evidence": "“ctx.fillRect(120, 120, size, size);” is one of four canvas calls drawing equal-sided squares at distinct positions.",
+      "failures": []
+    }
+  ],
+  "final_round": "round2;20 fresh real executions after strengthening the value-promise diagnostic and clarifying an ambiguous cost-only selection fixture",
+  "limitations": [
+    "Claude Code and Cursor behavior not tested; installations checked separately after publication.",
+    "No no-skill baseline comparison or repeated-seed robustness claim."
+  ]
+}

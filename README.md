@@ -61,3 +61,8 @@ The Opportunity Solution Tree skill has a separate [2026-11-27 quality audit](st
 ## Strategy Canvas
 
 `strategy-canvas`: evidence-backed competitive factors and value curves, comparable scales, explicit unknowns and hypothetical to-be profiles. [Quality audit](standards/AUDIT-STRATEGY-CANVAS-2026-11-27.md): Codex19/20, internal94/100; Claude Code/Cursor execution unverified.
+
+
+## Four Actions Framework
+
+`four-actions-framework`: evidence-aware ERRC options and buyer value/cost tests. [Quality audit](standards/AUDIT-FOUR-ACTIONS-2026-12-01.md): Codex20/20, internal96/100; Claude Code/Cursor execution unverified.
