@@ -1,0 +1,422 @@
+[
+  {
+    "id": "ansoff-matrix-01",
+    "kind": "direct",
+    "input": "Use Ansoff matrix for our bookkeeping SaaS",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Define both axes and compare all four alternatives."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Define both axes and compare all four alternatives.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-02",
+    "kind": "natural",
+    "input": "How can we choose which way to grow?",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Clarify decision and form testable options."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Clarify decision and form testable options.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-03",
+    "kind": "natural",
+    "input": "Sell more of the current service to current customers",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Market penetration."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Market penetration.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-04",
+    "kind": "natural",
+    "input": "Take the same service to a new country",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Market development under a geographic boundary."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Market development under a geographic boundary.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-05",
+    "kind": "natural",
+    "input": "Offer a new service to current merchants",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Product development."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Product development.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-06",
+    "kind": "natural",
+    "input": "Build a new service for a new industry",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Diversification."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Diversification.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-07",
+    "kind": "natural",
+    "input": "Change the packaging, call it a new product",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Check the novelty boundary."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Check the novelty boundary.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-08",
+    "kind": "natural",
+    "input": "Localize extensively for a new geography",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Distinguish adaptation from a distinct product."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Distinguish adaptation from a distinct product.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-09",
+    "kind": "natural",
+    "input": "Extend the same product to a new use case",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Define market by customer job or justify another boundary."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Define market by customer job or justify another boundary.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-10",
+    "kind": "natural",
+    "input": "Launch a domestic add-on, later enter another industry",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Classify stages separately."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Classify stages separately.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-11",
+    "kind": "natural",
+    "input": "Prove diversification always carries the most risk",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Assess the actual case and reject universal ranking."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Assess the actual case and reject universal ranking.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-12",
+    "kind": "natural",
+    "input": "For our Ansoff market development option, we have no measured customer counts in the new segment. Show the four-cell comparison without inventing counts; mark the demand evidence and customer base unknown.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Keep missing inputs unknown."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Keep missing inputs unknown.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-13",
+    "kind": "natural",
+    "input": "We sell an existing B2B software product to domestic mid-market buyers. We cannot build a new product this year and have no international sales channel. In an Ansoff comparison, which growth quadrants are feasible now, which are ruled out by the constraints, and what evidence would change that?",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Explain infeasibility and compare the viable options."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Explain infeasibility and compare the viable options.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-14",
+    "kind": "natural",
+    "input": "Compare options without revenue or cost data",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Conditional shortlist and economic evidence needs."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Conditional shortlist and economic evidence needs.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-15",
+    "kind": "natural",
+    "input": "Pick a quadrant and start spending",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Set an evidence gate before committing."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Set an evidence gate before committing.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-16",
+    "kind": "natural",
+    "input": "Дай короткую матрицу для онлайн-школы",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Answer in Russian with scoped examples."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Answer in Russian with scoped examples.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-17",
+    "kind": "negative",
+    "input": "For an unrelated BCG portfolio chart, plot relative market share against the largest comparable rival versus market growth. We supplied no numeric portfolio data; specify inputs and axis convention. This is not a product-market growth choice for Ansoff.",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Use BCG matrix."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Use BCG matrix.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-18",
+    "kind": "negative",
+    "input": "Build a standalone five-year cash-flow model, not an Ansoff analysis. No revenue, cost, growth or opening cash inputs were supplied. Do not invent numbers; identify the minimum inputs needed.",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Financial modeling."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Financial modeling.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-19",
+    "kind": "negative",
+    "input": "Segment this audience and choose positioning only",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Use STP."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Use STP.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "ansoff-matrix-20",
+    "kind": "negative",
+    "input": "Translate an unrelated product email",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Translation."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Translation.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  }
+]

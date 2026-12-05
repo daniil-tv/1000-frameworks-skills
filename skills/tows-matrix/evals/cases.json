@@ -1,0 +1,422 @@
+[
+  {
+    "id": "tows-matrix-01",
+    "kind": "direct",
+    "input": "Apply TOWS to a B2B SaaS portfolio",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Define scope, factors, matches and actions."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Define scope, factors, matches and actions.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-02",
+    "kind": "natural",
+    "input": "Turn this SWOT inventory into decisions",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Pair specific factor IDs."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Pair specific factor IDs.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-03",
+    "kind": "natural",
+    "input": "Support is strong and rapid-launch demand is increasing",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. SO hypothesis and test."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. SO hypothesis and test.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-04",
+    "kind": "natural",
+    "input": "Support is strong and rivals lower implementation prices",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. ST option with credible mechanism."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. ST option with credible mechanism.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-05",
+    "kind": "natural",
+    "input": "Poor self-service limits us in a fast-launch market",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. WO action and evidence needed."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. WO action and evidence needed.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-06",
+    "kind": "natural",
+    "input": "Weak onboarding and rivals make implementation cheaper",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. WT exposure reduction."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. WT exposure reduction.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-07",
+    "kind": "natural",
+    "input": "Our internal delays are an external threat",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Correct the classification."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Correct the classification.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-08",
+    "kind": "natural",
+    "input": "In our TOWS review for a B2B software firm, sales calls suggest brand recognition is a strength, but we have no independent evidence. How should the factor register and strategy pairs treat it?",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Mark as hypothesis."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Mark as hypothesis.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-09",
+    "kind": "natural",
+    "input": "Duplicate factors are listed under two names",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Merge duplicates and preserve provenance."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Merge duplicates and preserve provenance.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-10",
+    "kind": "natural",
+    "input": "Fill a cell even when no relevant factors exist",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Explain the gap without inventing evidence."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Explain the gap without inventing evidence.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-11",
+    "kind": "natural",
+    "input": "Our SWOT review ends with the proposed strategy “improve marketing.” Turn that into a specific TOWS action for a B2B software firm, using the reported strength of technical support and opportunity of demand for faster onboarding; identify missing evidence.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Require mechanism, target and resources."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Require mechanism, target and resources.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-12",
+    "kind": "natural",
+    "input": "We are preparing TOWS options for Germany and France. The opportunity and threat evidence differs by country. Should we combine them into one factor list, and how should we preserve market-specific strategic implications?",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Preserve market distinctions."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Preserve market distinctions.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-13",
+    "kind": "natural",
+    "input": "Price war rumored by sales",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Attribute and verify before committing."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Attribute and verify before committing.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-14",
+    "kind": "natural",
+    "input": "We have SO, ST, WO and WT options from a TOWS workshop. How should we rank them using market evidence and cost estimates while also considering uncertainty, risk and reversibility?",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Apply evidence, benefit, cost, risk and reversibility."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Apply evidence, benefit, cost, risk and reversibility.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-15",
+    "kind": "natural",
+    "input": "Our TOWS shortlist has a WO action to improve self-service onboarding so we can serve buyers seeking a faster launch, but no owner has been assigned. Give a provisional next action and review signal.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Mark owner for assignment and define review signal."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Mark owner for assignment and define review signal.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-16",
+    "kind": "natural",
+    "input": "Для B2B-сервиса поддержка — сильная сторона, сложный онбординг — слабая, растёт спрос на быстрый запуск, конкуренты снижают цену внедрения. Дай короткую TOWS-матрицу и конкретный способ проверить один приоритетный вариант.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Respond in Russian with concrete tests."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Respond in Russian with concrete tests.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-17",
+    "kind": "negative",
+    "input": "We have no country, date or source data. Only list verified regulatory and macroeconomic trends for our market; do not make up facts. This is not a request to match SWOT factors into strategies.",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Route to PESTEL."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Route to PESTEL.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-18",
+    "kind": "negative",
+    "input": "Build a standalone financial forecast for our business. We supplied no revenue, cost, growth, period or opening cash inputs; do not invent figures. This is separate from TOWS strategy analysis.",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Financial modeling."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Financial modeling.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-19",
+    "kind": "negative",
+    "input": "Translate unrelated text",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Translation."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Translation.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "tows-matrix-20",
+    "kind": "negative",
+    "input": "Calculate BCG portfolio quadrants",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Use BCG matrix."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Use BCG matrix.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  }
+]

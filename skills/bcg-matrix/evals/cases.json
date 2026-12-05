@@ -1,0 +1,422 @@
+[
+  {
+    "id": "bcg-matrix-01",
+    "kind": "direct",
+    "input": "Plot 20% vs 40%, market 100 to 110, growth cutoff 8%",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. 0.5, 10%, question mark."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. 0.5, 10%, question mark.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-02",
+    "kind": "natural",
+    "input": "How should we compare which businesses deserve funding?",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Define scope and supplement the matrix with economics."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Define scope and supplement the matrix with economics.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-03",
+    "kind": "natural",
+    "input": "Our unit leads at 45%, rivals at 30% and 10%",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Use 30% and compute 1.5."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Use 30% and compute 1.5.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-04",
+    "kind": "natural",
+    "input": "Our share is 20%, no competitor data",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Relative share undefined."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Relative share undefined.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-05",
+    "kind": "natural",
+    "input": "Rival share is zero",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. No division by zero."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. No division by zero.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-06",
+    "kind": "natural",
+    "input": "We are building a BCG growth-share matrix for three business units in Germany. One defined market grew from zero revenue last year to 100 this year. Calculate its market growth, or state why the ratio is undefined, and say whether to classify the unit now.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Growth undefined."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Growth undefined.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-07",
+    "kind": "natural",
+    "input": "Our revenue grew 25%, market unknown",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Do not substitute company growth."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Do not substitute company growth.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-08",
+    "kind": "natural",
+    "input": "Our BCG growth-share input mixes monthly market size for one business unit and annual market size for another. Explain how to normalize periods before calculating growth and comparing quadrants.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Require comparable periods."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Require comparable periods.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-09",
+    "kind": "natural",
+    "input": "Compare global company share to a local rival",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Align market scopes or withhold result."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Align market scopes or withhold result.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-10",
+    "kind": "natural",
+    "input": "For our BCG portfolio review, use 10% as a universal high-growth cutoff for every market and every investment horizon. We have supplied no market dynamics or rationale. Can you classify the units on that basis?",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Require contextual rationale."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Require contextual rationale.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-11",
+    "kind": "natural",
+    "input": "Relative share is exactly 1",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. State parity and boundary convention."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. State parity and boundary convention.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-12",
+    "kind": "natural",
+    "input": "Relative share is estimated at 0.8 to 1.2",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Record sensitivity and both possible outcomes."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Record sensitivity and both possible outcomes.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-13",
+    "kind": "natural",
+    "input": "All stars automatically deserve more budget",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Check margins, capex and cash flow."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Check margins, capex and cash flow.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-14",
+    "kind": "natural",
+    "input": "In our BCG matrix, all low-share/low-growth units are labeled dogs. Shut down all dogs immediately. What financial and portfolio checks should precede an exit decision?",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Check niche profits and portfolio dependencies."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Check niche profits and portfolio dependencies.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-15",
+    "kind": "natural",
+    "input": "We need a BCG growth-share chart for a portfolio of business units. Plot bubble sizes by sales, with relative market share and market growth on the axes. We have not supplied the numerical data; specify the chart convention and required inputs.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Label axes, orientation and bubble definition."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Label axes, orientation and bubble definition.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-16",
+    "kind": "natural",
+    "input": "Дай таблицу портфеля и дату пересмотра",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Use Russian and state review trigger."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Use Russian and state review trigger.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-17",
+    "kind": "negative",
+    "input": "Rate my employees as stars and dogs",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Employee evaluation is outside scope."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Employee evaluation is outside scope.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-18",
+    "kind": "negative",
+    "input": "Choose a new product or new market using Ansoff",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Route to Ansoff."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Route to Ansoff.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-19",
+    "kind": "negative",
+    "input": "Forecast our tax payments",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Financial forecasting task."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Financial forecasting task.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "bcg-matrix-20",
+    "kind": "negative",
+    "input": "Translate a product description",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Translation task."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Translation task.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  }
+]

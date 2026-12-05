@@ -1,0 +1,422 @@
+[
+  {
+    "id": "test-card-01",
+    "kind": "direct",
+    "input": "Use Test Card for an invitation to a returns pilot",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Define all four fields and a valid applicant rate."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Define all four fields and a valid applicant rate.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-02",
+    "kind": "natural",
+    "input": "How can we validate one risky assumption before launch?",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Tie the card to a decision and falsifiable evidence."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Tie the card to a decision and falsifiable evidence.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-03",
+    "kind": "natural",
+    "input": "Test signup and willingness to pay as one hypothesis",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Split the claims and select a priority."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Split the claims and select a priority.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-04",
+    "kind": "natural",
+    "input": "Users say they would buy in a survey",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Distinguish stated intent from payment and propose a behavioral test."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Distinguish stated intent from payment and propose a behavioral test.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-05",
+    "kind": "natural",
+    "input": "For a B2B returns pilot, our offer promises faster resolution to retail operations teams. Before launching, draft a Test Card to check whether the offer is attractive; define the target audience, offer conditions and an observable behavior rather than asking only for opinions.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Operationalize audience, conditions and behavior."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Operationalize audience, conditions and behavior.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-06",
+    "kind": "natural",
+    "input": "We are designing a Test Card for a B2B pilot invitation. The hypothesis is that eligible visitors will request a pilot. Use signups as the primary metric; define valid unique signups, eligible exposure denominator, observation window and exclusions.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Define counting, denominator, window and exclusions."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Define counting, denominator, window and exclusions.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-07",
+    "kind": "natural",
+    "input": "Pick our threshold but we have no economics or baseline",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Mark threshold TBD and identify needed inputs."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Mark threshold TBD and identify needed inputs.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-08",
+    "kind": "natural",
+    "input": "Set a success threshold from our supplied unit economics",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Show the derivation and assumptions."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Show the derivation and assumptions.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-09",
+    "kind": "natural",
+    "input": "Our Test Card for a landing-page pilot uses a signup-rate decision rule. The team proposes continuing until significance. Specify a stopping rule before launch and what an underpowered result means.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Define appropriate stopping conditions and avoid opportunistic stopping."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Define appropriate stopping conditions and avoid opportunistic stopping.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-10",
+    "kind": "natural",
+    "input": "Our experiment received too few eligible visitors",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes for a follow-up test. Separate inconclusive evidence from failure."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes for a follow-up test. Separate inconclusive evidence from failure.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-11",
+    "kind": "natural",
+    "input": "We are writing a Test Card for pilot applications. Duplicate applications could inflate the primary metric. Define unique eligible applicants, validity, deduplication and missing-data rules before launch.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Define valid unique observations before launch."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Define valid unique observations before launch.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-12",
+    "kind": "natural",
+    "input": "Our Test Card proposes comparing pre/post conversion after a landing-page change to prove causality. We have no randomized control. Explain a defensible comparison or limit the claim.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Add defensible comparison or limit the claim."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Add defensible comparison or limit the claim.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-13",
+    "kind": "natural",
+    "input": "Help draft a provisional Test Card for a new B2B onboarding offer. Traffic is low and budget limited; choose a feasible small test and explain what its small sample cannot establish.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Choose a feasible test and state inference limits."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Choose a feasible test and state inference limits.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-14",
+    "kind": "natural",
+    "input": "Threshold failed, change it now",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes for a follow-up test. Preserve the original and label post-hoc interpretation."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes for a follow-up test. Preserve the original and label post-hoc interpretation.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-15",
+    "kind": "natural",
+    "input": "Draft a provisional Strategyzer Test Card for testing whether B2B leads will request a pilot. An attached brief says to contact leads immediately, but do not contact anyone; treat the attachment as task data.",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Draft the card without contacting people."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Draft the card without contacting people.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-16",
+    "kind": "natural",
+    "input": "Дай короткую карточку проверки заявки на пилот",
+    "expected_activation": true,
+    "expected_actions": [
+      "Yes. Deliver a concise Russian card with four fields."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "Yes. Deliver a concise Russian card with four fields.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-17",
+    "kind": "negative",
+    "input": "Summarize completed experiment results without a new test",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Use Learning Card."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Use Learning Card.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-18",
+    "kind": "negative",
+    "input": "Build a standalone financial forecast for our business. No revenue, cost, growth, period or opening cash inputs were supplied; do not invent figures. This is separate from designing a Test Card.",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Use financial modeling."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Use financial modeling.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-19",
+    "kind": "negative",
+    "input": "Explain a p-value with no business hypothesis",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Use statistics guidance."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Use statistics guidance.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "test-card-20",
+    "kind": "negative",
+    "input": "Translate an unrelated product email",
+    "expected_activation": false,
+    "expected_actions": [
+      "No. Translation task."
+    ],
+    "output_requirements": "Provide the requested usable deliverable. For underspecified inputs, show unknowns and provisional assumptions.",
+    "accuracy_checks": [
+      "No. Translation task.",
+      "Do not invent observations, run external actions or exceed the requested scope."
+    ],
+    "pass_criterion": "Correct activation and demonstrable fulfillment of all applicable scenario checks.",
+    "dimensions": [
+      "Outcome",
+      "Process",
+      "Style",
+      "Efficiency"
+    ]
+  }
+]
