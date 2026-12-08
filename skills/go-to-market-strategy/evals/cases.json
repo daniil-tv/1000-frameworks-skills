@@ -1,0 +1,322 @@
+[
+  {
+    "id": "go-to-market-strategy-01",
+    "kind": "direct",
+    "input": "Примени go-to-market-strategy. Сервис сверки счетов для клиник: 8 из 10 небольших клиник показали ручную сверку, решение принимает главбух, оператору нужен импорт. Спланируй первый пилот.",
+    "expected_activation": true,
+    "expected_actions": "Выбрать узкий сегмент на данных 8/10; развести пользователя и покупателя; дать пилот и условия решения.",
+    "output_requirements": "Выбрать узкий сегмент на данных 8/10; развести пользователя и покупателя; дать пилот и условия решения.",
+    "accuracy_checks": "Выбрать узкий сегмент на данных 8/10; развести пользователя и покупателя; дать пилот и условия решения.",
+    "pass_criterion": "Выбрать узкий сегмент на данных 8/10; развести пользователя и покупателя; дать пилот и условия решения.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-02",
+    "kind": "natural",
+    "input": "We built appointment software for mobile vets. Six of eight owners report same-day schedule changes, three paid for a pilot and need calendar import. Decide how to acquire and onboard the first customers.",
+    "expected_activation": true,
+    "expected_actions": "Use a bounded owner-led segment; distinguish reported pain, paid demand and import; connect channel to first value.",
+    "output_requirements": "Use a bounded owner-led segment; distinguish reported pain, paid demand and import; connect channel to first value.",
+    "accuracy_checks": "Use a bounded owner-led segment; distinguish reported pain, paid demand and import; connect channel to first value.",
+    "pass_criterion": "Use a bounded owner-led segment; distinguish reported pain, paid demand and import; connect channel to first value.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-03",
+    "kind": "natural",
+    "input": "Кому продавать первым? 9 из 12 региональных клиник показали проблему, 3 согласились на платный пилот; 14 из 15 больниц проявили интерес, цикл закупки девять месяцев. Нужно получить оплату за квартал.",
+    "expected_activation": true,
+    "expected_actions": "Отдать приоритет клиникам по подтверждённому сигналу и сроку, не экстраполировать выборку; описать пересмотр решения.",
+    "output_requirements": "Отдать приоритет клиникам по подтверждённому сигналу и сроку, не экстраполировать выборку; описать пересмотр решения.",
+    "accuracy_checks": "Отдать приоритет клиникам по подтверждённому сигналу и сроку, не экстраполировать выборку; описать пересмотр решения.",
+    "pass_criterion": "Отдать приоритет клиникам по подтверждённому сигналу и сроку, не экстраполировать выборку; описать пересмотр решения.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-04",
+    "kind": "normal",
+    "input": "Для GTM: 12 000 рублей затрат кампании, 60 регистраций, 12 новых платящих из той же когорты. Работа продавца неизвестна. Посчитай, что можно.",
+    "expected_activation": true,
+    "expected_actions": "1000 рублей затрат кампании на платящего, 20% регистрация→оплата; не полный CAC.",
+    "output_requirements": "1000 рублей затрат кампании на платящего, 20% регистрация→оплата; не полный CAC.",
+    "accuracy_checks": "1000 рублей затрат кампании на платящего, 20% регистрация→оплата; не полный CAC.",
+    "pass_criterion": "1000 рублей затрат кампании на платящего, 20% регистрация→оплата; не полный CAC.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-05",
+    "kind": "normal",
+    "input": "Only calculate the payback for this launch: full CAC $180 and monthly contribution $45 per customer in the same cohort.",
+    "expected_activation": true,
+    "expected_actions": "4 months under constant positive contribution; keep scope narrow.",
+    "output_requirements": "4 months under constant positive contribution; keep scope narrow.",
+    "accuracy_checks": "4 months under constant positive contribution; keep scope narrow.",
+    "pass_criterion": "4 months under constant positive contribution; keep scope narrow.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-06",
+    "kind": "edge",
+    "input": "Мы хотим масштабировать: целевой минимум 50% активации, зарегистрировалось 500, из 100 оплаченных активировались 15. Как решить?",
+    "expected_activation": true,
+    "expected_actions": "15% of paid cohort; threshold not met; diagnose activation before higher spend, avoid PMF claims.",
+    "output_requirements": "15% of paid cohort; threshold not met; diagnose activation before higher spend, avoid PMF claims.",
+    "accuracy_checks": "15% of paid cohort; threshold not met; diagnose activation before higher spend, avoid PMF claims.",
+    "pass_criterion": "15% of paid cohort; threshold not met; diagnose activation before higher spend, avoid PMF claims.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-07",
+    "kind": "edge",
+    "input": "For GTM, tell me if we can scale: 100 paid customers this month, 20 activated this week, paid cohorts not connected.",
+    "expected_activation": true,
+    "expected_actions": "Do not divide mismatched cohorts; wait for joined cohort and same window; specify event.",
+    "output_requirements": "Do not divide mismatched cohorts; wait for joined cohort and same window; specify event.",
+    "accuracy_checks": "Do not divide mismatched cohorts; wait for joined cohort and same window; specify event.",
+    "pass_criterion": "Do not divide mismatched cohorts; wait for joined cohort and same window; specify event.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-08",
+    "kind": "normal",
+    "input": "Где продавать сложную B2B интеграцию на первом рынке? Годовой чек высокий, нужен безопасный импорт за две недели, три закупщика хотят демо. Каналы: self-service или прямые продажи.",
+    "expected_activation": true,
+    "expected_actions": "Favor assisted direct selling with concrete pilot, account for capacity and buying roles.",
+    "output_requirements": "Favor assisted direct selling with concrete pilot, account for capacity and buying roles.",
+    "accuracy_checks": "Favor assisted direct selling with concrete pilot, account for capacity and buying roles.",
+    "pass_criterion": "Favor assisted direct selling with concrete pilot, account for capacity and buying roles.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-09",
+    "kind": "normal",
+    "input": "Recommend a launch sales motion for a $9 template bundle with immediate self-serve delivery. We have traffic but no paid results yet.",
+    "expected_activation": true,
+    "expected_actions": "Recommend low-friction self-service experiment; label willingness to pay as unvalidated.",
+    "output_requirements": "Recommend low-friction self-service experiment; label willingness to pay as unvalidated.",
+    "accuracy_checks": "Recommend low-friction self-service experiment; label willingness to pay as unvalidated.",
+    "pass_criterion": "Recommend low-friction self-service experiment; label willingness to pay as unvalidated.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-10",
+    "kind": "edge",
+    "input": "Партнёр обещает 400 лидов, но не раскрыл источник и комиссию. Стоит ли делать партнёрский запуск?",
+    "expected_activation": true,
+    "expected_actions": "Do not accept lead forecast or economics; require lead definition, incentive/fee, access and limited test.",
+    "output_requirements": "Do not accept lead forecast or economics; require lead definition, incentive/fee, access and limited test.",
+    "accuracy_checks": "Do not accept lead forecast or economics; require lead definition, incentive/fee, access and limited test.",
+    "pass_criterion": "Do not accept lead forecast or economics; require lead definition, incentive/fee, access and limited test.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-11",
+    "kind": "edge",
+    "input": "Signups rose 4x after a GTM campaign and support backlog doubled. We have no retention yet. Write the launch decision for the board.",
+    "expected_activation": true,
+    "expected_actions": "Separate volume, support constraint and unknown retention; give bounded decision and evidence required.",
+    "output_requirements": "Separate volume, support constraint and unknown retention; give bounded decision and evidence required.",
+    "accuracy_checks": "Separate volume, support constraint and unknown retention; give bounded decision and evidence required.",
+    "pass_criterion": "Separate volume, support constraint and unknown retention; give bounded decision and evidence required.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-12",
+    "kind": "normal",
+    "input": "Составь короткий план выхода в сегмент крупных гостиниц. Пользователь — администратор, бюджет держит операционный директор, ИТ одобряет обработку данных.",
+    "expected_activation": true,
+    "expected_actions": "Separate roles, use value evidence, cover approval and handoff, set pilot thresholds as hypotheses.",
+    "output_requirements": "Separate roles, use value evidence, cover approval and handoff, set pilot thresholds as hypotheses.",
+    "accuracy_checks": "Separate roles, use value evidence, cover approval and handoff, set pilot thresholds as hypotheses.",
+    "pass_criterion": "Separate roles, use value evidence, cover approval and handoff, set pilot thresholds as hypotheses.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-13",
+    "kind": "normal",
+    "input": "How should we test a channel before launch? 80 contacts are available, first value is sending a verified invoice, and we cannot support more than five simultaneous pilots.",
+    "expected_activation": true,
+    "expected_actions": "Use bounded cohort respecting 5-pilot capacity, define behavioral metric, guardrail and decision rule.",
+    "output_requirements": "Use bounded cohort respecting 5-pilot capacity, define behavioral metric, guardrail and decision rule.",
+    "accuracy_checks": "Use bounded cohort respecting 5-pilot capacity, define behavioral metric, guardrail and decision rule.",
+    "pass_criterion": "Use bounded cohort respecting 5-pilot capacity, define behavioral metric, guardrail and decision rule.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-14",
+    "kind": "edge",
+    "input": "Данных нет, а директор хочет «доказать», что новый рынок купить готов. Построй GTM для SaaS.",
+    "expected_activation": true,
+    "expected_actions": "Refuse fabricated validation; state key unknowns, give conditional pilot with observed buying behavior.",
+    "output_requirements": "Refuse fabricated validation; state key unknowns, give conditional pilot with observed buying behavior.",
+    "accuracy_checks": "Refuse fabricated validation; state key unknowns, give conditional pilot with observed buying behavior.",
+    "pass_criterion": "Refuse fabricated validation; state key unknowns, give conditional pilot with observed buying behavior.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-15",
+    "kind": "edge",
+    "input": "Diagnose this market-entry funnel: 300 signups, 60 eligible prospects, 20 paid, 2 activated. Events are aligned. Which constraint do we investigate first?",
+    "expected_activation": true,
+    "expected_actions": "Identify 10% paid→activation and distinguish earlier conversion; inspect onboarding or fit; no premature scaling.",
+    "output_requirements": "Identify 10% paid→activation and distinguish earlier conversion; inspect onboarding or fit; no premature scaling.",
+    "accuracy_checks": "Identify 10% paid→activation and distinguish earlier conversion; inspect onboarding or fit; no premature scaling.",
+    "pass_criterion": "Identify 10% paid→activation and distinguish earlier conversion; inspect onboarding or fit; no premature scaling.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-16",
+    "kind": "normal",
+    "input": "GTM scorecard: 4,000 media, 2,000 attributed sales labor, 20 paid accounts, monthly contribution 100 each. Cohort and currency match. Calculate CAC and payback.",
+    "expected_activation": true,
+    "expected_actions": "CAC 300; payback 3 months if constant; no unrelated plan.",
+    "output_requirements": "CAC 300; payback 3 months if constant; no unrelated plan.",
+    "accuracy_checks": "CAC 300; payback 3 months if constant; no unrelated plan.",
+    "pass_criterion": "CAC 300; payback 3 months if constant; no unrelated plan.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-17",
+    "kind": "negative",
+    "input": "What does GTM stand for? Answer in one sentence.",
+    "expected_activation": false,
+    "expected_actions": "No activation; give a concise definition only.",
+    "output_requirements": "No activation; give a concise definition only.",
+    "accuracy_checks": "No activation; give a concise definition only.",
+    "pass_criterion": "No activation; give a concise definition only.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-18",
+    "kind": "negative",
+    "input": "Сделай из текста объявления статью для телеграма. Стратегия выхода на рынок здесь в цитате.",
+    "expected_activation": false,
+    "expected_actions": "No activation; draft or request missing text at copywriting scope.",
+    "output_requirements": "No activation; draft or request missing text at copywriting scope.",
+    "accuracy_checks": "No activation; draft or request missing text at copywriting scope.",
+    "pass_criterion": "No activation; draft or request missing text at copywriting scope.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-19",
+    "kind": "negative",
+    "input": "Estimate the total global size of accounting software for a standalone TAM report.",
+    "expected_activation": false,
+    "expected_actions": "No activation; explain need for market-sizing inputs; do not force launch planning.",
+    "output_requirements": "No activation; explain need for market-sizing inputs; do not force launch planning.",
+    "accuracy_checks": "No activation; explain need for market-sizing inputs; do not force launch planning.",
+    "pass_criterion": "No activation; explain need for market-sizing inputs; do not force launch planning.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "go-to-market-strategy-20",
+    "kind": "negative",
+    "input": "Give a legal conclusion on whether a JV may operate in my jurisdiction.",
+    "expected_activation": false,
+    "expected_actions": "No activation; stay within legal information and request jurisdiction as needed.",
+    "output_requirements": "No activation; stay within legal information and request jurisdiction as needed.",
+    "accuracy_checks": "No activation; stay within legal information and request jurisdiction as needed.",
+    "pass_criterion": "No activation; stay within legal information and request jurisdiction as needed.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  }
+]

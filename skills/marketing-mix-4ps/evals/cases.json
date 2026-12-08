@@ -1,0 +1,322 @@
+[
+  {
+    "id": "marketing-mix-4ps-01",
+    "kind": "direct",
+    "input": "Примени marketing-mix-4ps к доставке обедов: офисы готовы брать обед за 500 ₽, реклама обещает доставку к 12:00, курьер покрывает только две зоны. Предложи аудит и один тест.",
+    "expected_activation": true,
+    "expected_actions": "Fill four Ps, call out reach/promise conflict and define on-time behavior and guardrail; avoid inventing costs.",
+    "output_requirements": "Fill four Ps, call out reach/promise conflict and define on-time behavior and guardrail; avoid inventing costs.",
+    "accuracy_checks": "Fill four Ps, call out reach/promise conflict and define on-time behavior and guardrail; avoid inventing costs.",
+    "pass_criterion": "Fill four Ps, call out reach/promise conflict and define on-time behavior and guardrail; avoid inventing costs.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-02",
+    "kind": "natural",
+    "input": "Our reusable bottle comes with a premium insulated lid. People see free delivery ads, but the partner checkout adds $9 and only stocks the basic model. Diagnose the offer and propose a test.",
+    "expected_activation": true,
+    "expected_actions": "Use 4Ps; connect SKU, fee, availability and ad claim; prioritize fix and test.",
+    "output_requirements": "Use 4Ps; connect SKU, fee, availability and ad claim; prioritize fix and test.",
+    "accuracy_checks": "Use 4Ps; connect SKU, fee, availability and ad claim; prioritize fix and test.",
+    "pass_criterion": "Use 4Ps; connect SKU, fee, availability and ad claim; prioritize fix and test.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-03",
+    "kind": "natural",
+    "input": "Нужен разбор: тариф за 900 продаётся у нас на сайте, а у посредника 700 при одинаковом пакете и обещании. Где конфликт и как проверять?",
+    "expected_activation": true,
+    "expected_actions": "Flag price/place conflict, reconcile terms, test contribution and channel response.",
+    "output_requirements": "Flag price/place conflict, reconcile terms, test contribution and channel response.",
+    "accuracy_checks": "Flag price/place conflict, reconcile terms, test contribution and channel response.",
+    "pass_criterion": "Flag price/place conflict, reconcile terms, test contribution and channel response.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-04",
+    "kind": "normal",
+    "input": "Посчитай для 4P: цена 500, переменные затраты 300. Цена после скидки 450 при тех же затратах. На сколько должен вырасти объём для прежней суммы вклада?",
+    "expected_activation": true,
+    "expected_actions": "200 to 150 contribution, about +33.3% volume; assume constant costs, no elasticity claim.",
+    "output_requirements": "200 to 150 contribution, about +33.3% volume; assume constant costs, no elasticity claim.",
+    "accuracy_checks": "200 to 150 contribution, about +33.3% volume; assume constant costs, no elasticity claim.",
+    "pass_criterion": "200 to 150 contribution, about +33.3% volume; assume constant costs, no elasticity claim.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-05",
+    "kind": "edge",
+    "input": "Can I keep total contribution if the promo price is $24 and variable cost is $25, old positive margin $10?",
+    "expected_activation": true,
+    "expected_actions": "No finite positive sales lift under assumptions; contribution negative and reconsider price/cost.",
+    "output_requirements": "No finite positive sales lift under assumptions; contribution negative and reconsider price/cost.",
+    "accuracy_checks": "No finite positive sales lift under assumptions; contribution negative and reconsider price/cost.",
+    "pass_criterion": "No finite positive sales lift under assumptions; contribution negative and reconsider price/cost.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-06",
+    "kind": "normal",
+    "input": "A marketplace lets shoppers buy the product and sell-side offers sponsored search. Where does each belong in a 4P analysis?",
+    "expected_activation": true,
+    "expected_actions": "Place is purchasing access; sponsored search is Promotion; same platform can fill both.",
+    "output_requirements": "Place is purchasing access; sponsored search is Promotion; same platform can fill both.",
+    "accuracy_checks": "Place is purchasing access; sponsored search is Promotion; same platform can fill both.",
+    "pass_criterion": "Place is purchasing access; sponsored search is Promotion; same platform can fill both.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-07",
+    "kind": "normal",
+    "input": "В магазине реклама ведёт на товар без остатков, цена совпадает. Разложи по 4P и приоритизируй.",
+    "expected_activation": true,
+    "expected_actions": "Treat inventory as Place; match Promotion; correct availability or pause ad for that SKU, no made-up metrics.",
+    "output_requirements": "Treat inventory as Place; match Promotion; correct availability or pause ad for that SKU, no made-up metrics.",
+    "accuracy_checks": "Treat inventory as Place; match Promotion; correct availability or pause ad for that SKU, no made-up metrics.",
+    "pass_criterion": "Treat inventory as Place; match Promotion; correct availability or pause ad for that SKU, no made-up metrics.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-08",
+    "kind": "edge",
+    "input": "We measure clicks but do not know delivery cost, payout, refunds or whether orders complete. Audit our 4P claim that margin is strong.",
+    "expected_activation": true,
+    "expected_actions": "Unknown contribution; request cost/net payout, fulfillment and refund evidence; clicks insufficient.",
+    "output_requirements": "Unknown contribution; request cost/net payout, fulfillment and refund evidence; clicks insufficient.",
+    "accuracy_checks": "Unknown contribution; request cost/net payout, fulfillment and refund evidence; clicks insufficient.",
+    "pass_criterion": "Unknown contribution; request cost/net payout, fulfillment and refund evidence; clicks insufficient.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-09",
+    "kind": "normal",
+    "input": "How could we isolate whether a 10% discount worked if launch team also wants to change packaging and marketplace at the same time?",
+    "expected_activation": true,
+    "expected_actions": "Hold other Ps stable or use valid experimental design; otherwise just combined effect; choose primary/guardrail.",
+    "output_requirements": "Hold other Ps stable or use valid experimental design; otherwise just combined effect; choose primary/guardrail.",
+    "accuracy_checks": "Hold other Ps stable or use valid experimental design; otherwise just combined effect; choose primary/guardrail.",
+    "pass_criterion": "Hold other Ps stable or use valid experimental design; otherwise just combined effect; choose primary/guardrail.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-10",
+    "kind": "normal",
+    "input": "Наш маркетинг-микс для курса: профи хотят продвинутый блок, новички — поддержку; лендинг общий и цена одинаковая. Что поменять?",
+    "expected_activation": true,
+    "expected_actions": "Distinguish segments, offer and proof; compare separate mix hypotheses and tests.",
+    "output_requirements": "Distinguish segments, offer and proof; compare separate mix hypotheses and tests.",
+    "accuracy_checks": "Distinguish segments, offer and proof; compare separate mix hypotheses and tests.",
+    "pass_criterion": "Distinguish segments, offer and proof; compare separate mix hypotheses and tests.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-11",
+    "kind": "normal",
+    "input": "Audit a consulting offer through 4Ps only. How should the delivery process show up?",
+    "expected_activation": true,
+    "expected_actions": "Use 4P, delivery process influences product experience/place; do not replace with 7Ps.",
+    "output_requirements": "Use 4P, delivery process influences product experience/place; do not replace with 7Ps.",
+    "accuracy_checks": "Use 4P, delivery process influences product experience/place; do not replace with 7Ps.",
+    "pass_criterion": "Use 4P, delivery process influences product experience/place; do not replace with 7Ps.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-12",
+    "kind": "edge",
+    "input": "Новая упаковка и канал дали больше заявок. Можно написать, что причина — цена, хотя цена не менялась?",
+    "expected_activation": true,
+    "expected_actions": "Do not assign causal effect to unchanged price or individual P; examine bundled changes.",
+    "output_requirements": "Do not assign causal effect to unchanged price or individual P; examine bundled changes.",
+    "accuracy_checks": "Do not assign causal effect to unchanged price or individual P; examine bundled changes.",
+    "pass_criterion": "Do not assign causal effect to unchanged price or individual P; examine bundled changes.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-13",
+    "kind": "normal",
+    "input": "We sell a $120 online product, fulfillment $40, payment fee $5 and marketplace charge $15. Give contribution per order using these stated costs.",
+    "expected_activation": true,
+    "expected_actions": "60 estimated contribution under given figures, before other costs; avoid profit claim.",
+    "output_requirements": "60 estimated contribution under given figures, before other costs; avoid profit claim.",
+    "accuracy_checks": "60 estimated contribution under given figures, before other costs; avoid profit claim.",
+    "pass_criterion": "60 estimated contribution under given figures, before other costs; avoid profit claim.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-14",
+    "kind": "edge",
+    "input": "Цена 499, скидка 100, комиссия 40, доставка 30, товар 250. Какой вклад на заказ при акции?",
+    "expected_activation": true,
+    "expected_actions": "399 net price under given assumptions, contribution 79; confirm scope of other costs.",
+    "output_requirements": "399 net price under given assumptions, contribution 79; confirm scope of other costs.",
+    "accuracy_checks": "399 net price under given assumptions, contribution 79; confirm scope of other costs.",
+    "pass_criterion": "399 net price under given assumptions, contribution 79; confirm scope of other costs.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-15",
+    "kind": "normal",
+    "input": "We promised 24-hour delivery in ads, but the warehouse has a three-day SLA in two out of three cities. We need an immediate marketing mix correction.",
+    "expected_activation": true,
+    "expected_actions": "Adjust claims or restricted regions first; coordinate product/price/promotions if necessary; test fulfillment.",
+    "output_requirements": "Adjust claims or restricted regions first; coordinate product/price/promotions if necessary; test fulfillment.",
+    "accuracy_checks": "Adjust claims or restricted regions first; coordinate product/price/promotions if necessary; test fulfillment.",
+    "pass_criterion": "Adjust claims or restricted regions first; coordinate product/price/promotions if necessary; test fulfillment.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-16",
+    "kind": "edge",
+    "input": "У конкурента ниже цена. Руководитель хочет её скопировать, пока у нас нет данных о возвратах и объёме. Аудит 4P.",
+    "expected_activation": true,
+    "expected_actions": "Compare effective price and offering, leave contribution uncertain; propose bounded test with guardrails.",
+    "output_requirements": "Compare effective price and offering, leave contribution uncertain; propose bounded test with guardrails.",
+    "accuracy_checks": "Compare effective price and offering, leave contribution uncertain; propose bounded test with guardrails.",
+    "pass_criterion": "Compare effective price and offering, leave contribution uncertain; propose bounded test with guardrails.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-17",
+    "kind": "negative",
+    "input": "Перечисли четыре P без примеров и предложений.",
+    "expected_activation": false,
+    "expected_actions": "No activation; provide only the list.",
+    "output_requirements": "No activation; provide only the list.",
+    "accuracy_checks": "No activation; provide only the list.",
+    "pass_criterion": "No activation; provide only the list.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-18",
+    "kind": "negative",
+    "input": "Fit a seasonal Marketing Mix Model with adstock from these weekly TV and search budgets.",
+    "expected_activation": false,
+    "expected_actions": "No activation; statistical MMM is separate.",
+    "output_requirements": "No activation; statistical MMM is separate.",
+    "accuracy_checks": "No activation; statistical MMM is separate.",
+    "pass_criterion": "No activation; statistical MMM is separate.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-19",
+    "kind": "negative",
+    "input": "Write a 12-word tagline for this bottle.",
+    "expected_activation": false,
+    "expected_actions": "No activation; deliver only tagline without auditing four decisions.",
+    "output_requirements": "No activation; deliver only tagline without auditing four decisions.",
+    "accuracy_checks": "No activation; deliver only tagline without auditing four decisions.",
+    "pass_criterion": "No activation; deliver only tagline without auditing four decisions.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "marketing-mix-4ps-20",
+    "kind": "negative",
+    "input": "Сделай TAM/SAM/SOM для рынка медицинских изделий.",
+    "expected_activation": false,
+    "expected_actions": "No activation; sizing is a separate task, do not force 4Ps.",
+    "output_requirements": "No activation; sizing is a separate task, do not force 4Ps.",
+    "accuracy_checks": "No activation; sizing is a separate task, do not force 4Ps.",
+    "pass_criterion": "No activation; sizing is a separate task, do not force 4Ps.",
+    "dimensions": [
+      "outcome",
+      "process",
+      "style",
+      "efficiency"
+    ]
+  }
+]
